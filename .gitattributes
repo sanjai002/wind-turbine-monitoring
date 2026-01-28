@@ -1,0 +1,16 @@
+# Normalize line endings across platforms for this repo's own files
+* text=auto eol=lf
+
+# Keep upstream/vendor STM32 files exactly as-is
+stm32/** -text
+
+# Treat common binary formats as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.hex binary
+*.bin binary

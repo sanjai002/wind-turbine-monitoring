@@ -1,0 +1,13 @@
+{
+  "name": "live-audio-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chart.js vendor deps for Flask dashboard",
+  "scripts": {
+    "vendor": "mkdir -p static/vendor && cp node_modules/chart.js/dist/chart.min.js static/vendor/ && cp node_modules/chartjs-plugin-streaming/dist/chartjs-plugin-streaming.min.js static/vendor/"
+  },
+  "dependencies": {
+    "chart.js": "3.9.1",
+    "chartjs-plugin-streaming": "^2.0.0"
+  }
+}

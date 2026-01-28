@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+ENV/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+
+*.log
+
+# --- Node / npm ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+# --- Build artifacts (STM32 / embedded toolchains) ---
+**/Debug/
+**/Release/
+**/build/
+**/out/
+**/cmake-build-*/
+
+*.o
+*.obj
+*.d
+*.dep
+*.map
+*.elf
+*.axf
+*.lst
+*.su
+*.bak
+*.tmp

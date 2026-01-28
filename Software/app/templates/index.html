@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Live Audio Features</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+
+    <!-- Vendor JS (copied in via npm -> static/vendor) -->
+    <script defer src="{{ url_for('static', filename='vendor/chart.min.js') }}"></script>
+    <script defer src="{{ url_for('static', filename='vendor/chartjs-plugin-streaming.min.js') }}"></script>
+
+    <script defer src="{{ url_for('static', filename='js/live_charts.js') }}"></script>
+  </head>
+
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Live Audio Features</h1>
+        <div class="sub">RMS / Peak / ZCR (realtime) + FFT (live)</div>
+      </div>
+
+      <div class="controls">
+        <div class="cfg">
+          <label>UDP Port <input id="udpPort" type="number" value="5001" min="1" max="65535" /></label>
+          <label>Window <input id="window" type="number" value="1024" min="64" step="64" /></label>
+          <label>FFT bins <input id="fftBins" type="number" value="64" min="0" max="512" step="1" /></label>
+        </div>
+
+        <div class="buttons">
+          <button id="startBtn" class="primary">Start</button>
+          <button id="stopBtn" class="danger" disabled>Stop</button>
+        </div>
+
+        <div id="status" class="status">Idle</div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>RMS</h2>
+        <canvas id="rmsChart"></canvas>
+      </section>
+
+      <section class="card">
+        <h2>Peak</h2>
+        <canvas id="peakChart"></canvas>
+      </section>
+
+      <section class="card">
+        <h2>ZCR</h2>
+        <canvas id="zcrChart"></canvas>
+      </section>
+
+      <section class="card full">
+        <h2>FFT Magnitude</h2>
+        <canvas id="fftChart"></canvas>
+      </section>
+    </main>
+  </body>
+</html>
